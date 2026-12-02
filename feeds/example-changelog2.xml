@@ -1,5 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>example-changelog2 Updates</title><link>https://gpwclark.github.io/watcher/content/example-changelog2/20261201-080422912900.html</link><description>Updates from example-changelog2</description><language>en</language><lastBuildDate>Tue, 01 Dec 2026 08:04:22 +0000</lastBuildDate><item><title>Countdown to  New Year 2027 in Cheyenne</title><link>https://gpwclark.github.io/watcher/content/example-changelog2/20261201-080422912900.html?date=2026-12-01T08:04:22.912632+00:00</link><description><![CDATA[Count the seconds to the New Year in any location or time zone.
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>example-changelog2 Updates</title><link>https://gpwclark.github.io/watcher/content/example-changelog2/20261202-094342037523.html</link><description>Updates from example-changelog2</description><language>en</language><lastBuildDate>Wed, 02 Dec 2026 09:43:42 +0000</lastBuildDate><item><title>Countdown to  New Year 2027 in Hermiston</title><link>https://gpwclark.github.io/watcher/content/example-changelog2/20261202-094342037523.html?date=2026-12-02T09:43:42.037160+00:00</link><description><![CDATA[Count the seconds to the New Year in any location or time zone.
+
+<pre><code>@@ -2,21 +2,21 @@
+ <p>](/)</p>
+ <br>
+ <p>[](/counters/fullscreen.html?mode=m&year=2027)</p>
+-<pre>30       days</pre>
+-<pre>742      hours</pre>
+-<pre>44575    minutes</pre>
+-<p>2674538  seconds</p>
++<pre>29       days</pre>
++<pre>718      hours</pre>
++<pre>43096    minutes</pre>
++<p>2585779  seconds</p>
+ <br>
+ <br>
+-<p>until Friday, January 1, 2027 ([Cheyenne](/worldclock/usa/cheyenne) time)</p>
++<p>until Friday, January 1, 2027 ([Hermiston](/worldclock/usa/hermiston) time)</p>
+ <br>
+ <p>[](/counters/fullscreen.html?mode=a&year=2027)</p>
+ <br>
+-<p>30 days, 22 hours, 55 minutes, 38 seconds</p>
++<p>29 days, 22 hours, 16 minutes, 19 seconds</p>
+ <br>
+-<p>until Friday, January 1, 2027 ([Cheyenne](/worldclock/usa/cheyenne) time)</p>
++<p>until Friday, January 1, 2027 ([Hermiston](/worldclock/usa/hermiston) time)</p>
+ <br>
+-<p>Current time is Tuesday, December 1, 2026 at 1:04:22 am [MST](/time/zones/mst) (local time in [](/worldclock/usa/cheyenne)[Cheyenne](/worldclock/usa/cheyenne))</p>
++<p>Current time is Wednesday, December 2, 2026 at 1:43:41 am [PST](/time/zones/pst) (local time in [](/worldclock/usa/hermiston)[Hermiston](/worldclock/usa/hermiston))</p>
+ <br>
+ <p>You may need to press Reload or Refresh on your browser to update the numbers.</p>
+ <br></code></pre>]]></description><pubDate>Wed, 02 Dec 2026 09:43:42 +0000</pubDate><guid>example-changelog2-a21cb307</guid></item><item><title>Countdown to  New Year 2027 in Cheyenne</title><link>https://gpwclark.github.io/watcher/content/example-changelog2/20261201-080422912900.html?date=2026-12-01T08:04:22.912632+00:00</link><description><![CDATA[Count the seconds to the New Year in any location or time zone.
 
 <pre><code>@@ -2,21 +2,21 @@
  <p>](/)</p>
@@ -558,33 +589,4 @@
 +<p>Current time is Sunday, November 22, 2026 at 8:41:53 pm [PST](/time/zones/pst) (local time in [](/worldclock/usa/ephrata)[Ephrata](/worldclock/usa/ephrata))</p>
  <br>
  <p>You may need to press Reload or Refresh on your browser to update the numbers.</p>
- <br></code></pre>]]></description><pubDate>Mon, 23 Nov 2026 04:41:53 +0000</pubDate><guid>example-changelog2-12a1cf61</guid></item><item><title>Countdown to  New Year 2027 in Ephrata</title><link>https://gpwclark.github.io/watcher/content/example-changelog2/20261122-225654350938.html?date=2026-11-22T22:56:54.350654+00:00</link><description><![CDATA[Count the seconds to the New Year in any location or time zone.
-
-<pre><code>@@ -3,20 +3,20 @@
- <br>
- <p>[](/counters/fullscreen.html?mode=m&year=2027)</p>
- <pre>39       days</pre>
--<pre>951      hours</pre>
--<pre>57074    minutes</pre>
--<p>3424460  seconds</p>
-+<pre>945      hours</pre>
-+<pre>56703    minutes</pre>
-+<p>3402186  seconds</p>
- <br>
- <br>
--<p>until Friday, January 1, 2027 ([Washington DC, District of Columbia](/worldclock/usa/washington-dc) time)</p>
-+<p>until Friday, January 1, 2027 ([Ephrata](/worldclock/usa/ephrata) time)</p>
- <br>
- <p>[](/counters/fullscreen.html?mode=a&year=2027)</p>
- <br>
--<p>39 days, 15 hours, 14 minutes, 20 seconds</p>
-+<p>39 days, 9 hours, 3 minutes, 6 seconds</p>
- <br>
--<p>until Friday, January 1, 2027 ([Washington DC, District of Columbia](/worldclock/usa/washington-dc) time)</p>
-+<p>until Friday, January 1, 2027 ([Ephrata](/worldclock/usa/ephrata) time)</p>
- <br>
--<p>Current time is Sunday, November 22, 2026 at 8:45:40 am [EST](/time/zones/est) (local time in [](/worldclock/usa/washington-dc)[Washington DC, District of Columbia](/worldclock/usa/washington-dc))</p>
-+<p>Current time is Sunday, November 22, 2026 at 2:56:54 pm [PST](/time/zones/pst) (local time in [](/worldclock/usa/ephrata)[Ephrata](/worldclock/usa/ephrata))</p>
- <br>
- <p>You may need to press Reload or Refresh on your browser to update the numbers.</p>
- <br></code></pre>]]></description><pubDate>Sun, 22 Nov 2026 22:56:54 +0000</pubDate><guid>example-changelog2-f336b5fe</guid></item></channel></rss>
+ <br></code></pre>]]></description><pubDate>Mon, 23 Nov 2026 04:41:53 +0000</pubDate><guid>example-changelog2-12a1cf61</guid></item></channel></rss>
