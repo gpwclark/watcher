@@ -1,5 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>example-changelog Updates</title><link>https://gpwclark.github.io/watcher/content/example-changelog/20261205-145327374406.html</link><description>Updates from example-changelog</description><language>en</language><lastBuildDate>Sat, 05 Dec 2026 14:53:27 +0000</lastBuildDate><item><title>Countdown to  New Year 2027 in Hermiston</title><link>https://gpwclark.github.io/watcher/content/example-changelog/20261205-145327374406.html?date=2026-12-05T14:53:27.374104+00:00</link><description><![CDATA[Count the seconds to the New Year in any location or time zone.
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>example-changelog Updates</title><link>https://gpwclark.github.io/watcher/content/example-changelog/20261205-233622300525.html</link><description>Updates from example-changelog</description><language>en</language><lastBuildDate>Sat, 05 Dec 2026 23:36:22 +0000</lastBuildDate><item><title>Countdown to  New Year 2027 in Chicago</title><link>https://gpwclark.github.io/watcher/content/example-changelog/20261205-233622300525.html?date=2026-12-05T23:36:22.300238+00:00</link><description><![CDATA[Count the seconds to the New Year in any location or time zone.
+
+<pre><code>@@ -3,20 +3,20 @@
+ <br>
+ <p>[](/counters/fullscreen.html?mode=m&year=2027)</p>
+ <pre>26       days</pre>
+-<pre>641      hours</pre>
+-<pre>38466    minutes</pre>
+-<p>2307993  seconds</p>
++<pre>630      hours</pre>
++<pre>37823    minutes</pre>
++<p>2269418  seconds</p>
+ <br>
+ <br>
+-<p>until Friday, January 1, 2027 ([Hermiston](/worldclock/usa/hermiston) time)</p>
++<p>until Friday, January 1, 2027 ([Chicago](/worldclock/usa/chicago) time)</p>
+ <br>
+ <p>[](/counters/fullscreen.html?mode=a&year=2027)</p>
+ <br>
+-<p>26 days, 17 hours, 6 minutes, 33 seconds</p>
++<p>26 days, 6 hours, 23 minutes, 38 seconds</p>
+ <br>
+-<p>until Friday, January 1, 2027 ([Hermiston](/worldclock/usa/hermiston) time)</p>
++<p>until Friday, January 1, 2027 ([Chicago](/worldclock/usa/chicago) time)</p>
+ <br>
+-<p>Current time is Saturday, December 5, 2026 at 6:53:27 am [PST](/time/zones/pst) (local time in [](/worldclock/usa/hermiston)[Hermiston](/worldclock/usa/hermiston))</p>
++<p>Current time is Saturday, December 5, 2026 at 5:36:22 pm [CST](/time/zones/cst) (local time in [](/worldclock/usa/chicago)[Chicago](/worldclock/usa/chicago))</p>
+ <br>
+ <p>You may need to press Reload or Refresh on your browser to update the numbers.</p>
+ <br></code></pre>]]></description><pubDate>Sat, 05 Dec 2026 23:36:22 +0000</pubDate><guid>example-changelog-33f9c73c</guid></item><item><title>Countdown to  New Year 2027 in Hermiston</title><link>https://gpwclark.github.io/watcher/content/example-changelog/20261205-145327374406.html?date=2026-12-05T14:53:27.374104+00:00</link><description><![CDATA[Count the seconds to the New Year in any location or time zone.
 
 <pre><code>@@ -3,20 +3,20 @@
  <br>
@@ -562,35 +591,4 @@
 +<p>Current time is Wednesday, November 25, 2026 at 7:18:06 pm [CST](/time/zones/cst) (local time in [](/worldclock/usa/chicago)[Chicago](/worldclock/usa/chicago))</p>
  <br>
  <p>You may need to press Reload or Refresh on your browser to update the numbers.</p>
- <br></code></pre>]]></description><pubDate>Thu, 26 Nov 2026 01:18:06 +0000</pubDate><guid>example-changelog-7be36d66</guid></item><item><title>Countdown to  New Year 2027 in Chicago</title><link>https://gpwclark.github.io/watcher/content/example-changelog/20261125-162552976142.html?date=2026-11-25T16:25:52.975843+00:00</link><description><![CDATA[Count the seconds to the New Year in any location or time zone.
-
-<pre><code>@@ -2,21 +2,21 @@
- <p>](/)</p>
- <br>
- <p>[](/counters/fullscreen.html?mode=m&year=2027)</p>
--<pre>37       days</pre>
--<pre>893      hours</pre>
--<pre>53595    minutes</pre>
--<p>3215729  seconds</p>
-+<pre>36       days</pre>
-+<pre>877      hours</pre>
-+<pre>52654    minutes</pre>
-+<p>3159248  seconds</p>
- <br>
- <br>
--<p>until Friday, January 1, 2027 ([Phoenix](/worldclock/usa/phoenix) time)</p>
-+<p>until Friday, January 1, 2027 ([Chicago](/worldclock/usa/chicago) time)</p>
- <br>
- <p>[](/counters/fullscreen.html?mode=a&year=2027)</p>
- <br>
--<p>37 days, 5 hours, 15 minutes, 29 seconds</p>
-+<p>36 days, 13 hours, 34 minutes, 8 seconds</p>
- <br>
--<p>until Friday, January 1, 2027 ([Phoenix](/worldclock/usa/phoenix) time)</p>
-+<p>until Friday, January 1, 2027 ([Chicago](/worldclock/usa/chicago) time)</p>
- <br>
--<p>Current time is Tuesday, November 24, 2026 at 6:44:31 pm [MST](/time/zones/mst) (local time in [](/worldclock/usa/phoenix)[Phoenix](/worldclock/usa/phoenix))</p>
-+<p>Current time is Wednesday, November 25, 2026 at 10:25:52 am [CST](/time/zones/cst) (local time in [](/worldclock/usa/chicago)[Chicago](/worldclock/usa/chicago))</p>
- <br>
- <p>You may need to press Reload or Refresh on your browser to update the numbers.</p>
- <br></code></pre>]]></description><pubDate>Wed, 25 Nov 2026 16:25:52 +0000</pubDate><guid>example-changelog-dc80a6c0</guid></item></channel></rss>
+ <br></code></pre>]]></description><pubDate>Thu, 26 Nov 2026 01:18:06 +0000</pubDate><guid>example-changelog-7be36d66</guid></item></channel></rss>
