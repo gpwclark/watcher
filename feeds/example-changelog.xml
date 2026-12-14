@@ -1,5 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>example-changelog Updates</title><link>https://gpwclark.github.io/watcher/content/example-changelog/20261213-071132209374.html</link><description>Updates from example-changelog</description><language>en</language><lastBuildDate>Sun, 13 Dec 2026 07:11:32 +0000</lastBuildDate><item><title>Countdown to  New Year 2027 in Washington DC, District of Columbia</title><link>https://gpwclark.github.io/watcher/content/example-changelog/20261213-071132209374.html?date=2026-12-13T07:11:32.209091+00:00</link><description><![CDATA[Count the seconds to the New Year in any location or time zone.
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>example-changelog Updates</title><link>https://gpwclark.github.io/watcher/content/example-changelog/20261214-025319434899.html</link><description>Updates from example-changelog</description><language>en</language><lastBuildDate>Mon, 14 Dec 2026 02:53:19 +0000</lastBuildDate><item><title>Countdown to  New Year 2027 in Atlanta</title><link>https://gpwclark.github.io/watcher/content/example-changelog/20261214-025319434899.html?date=2026-12-14T02:53:19.434599+00:00</link><description><![CDATA[Count the seconds to the New Year in any location or time zone.
+
+<pre><code>@@ -3,20 +3,20 @@
+ <br>
+ <p>[](/counters/fullscreen.html?mode=m&year=2027)</p>
+ <pre>18       days</pre>
+-<pre>453      hours</pre>
+-<pre>27228    minutes</pre>
+-<p>1633708  seconds</p>
++<pre>434      hours</pre>
++<pre>26046    minutes</pre>
++<p>1562801  seconds</p>
+ <br>
+ <br>
+-<p>until Friday, January 1, 2027 ([Washington DC, District of Columbia](/worldclock/usa/washington-dc) time)</p>
++<p>until Friday, January 1, 2027 ([Atlanta](/worldclock/usa/atlanta) time)</p>
+ <br>
+ <p>[](/counters/fullscreen.html?mode=a&year=2027)</p>
+ <br>
+-<p>18 days, 21 hours, 48 minutes, 28 seconds</p>
++<p>18 days, 2 hours, 6 minutes, 41 seconds</p>
+ <br>
+-<p>until Friday, January 1, 2027 ([Washington DC, District of Columbia](/worldclock/usa/washington-dc) time)</p>
++<p>until Friday, January 1, 2027 ([Atlanta](/worldclock/usa/atlanta) time)</p>
+ <br>
+-<p>Current time is Sunday, December 13, 2026 at 2:11:32 am [EST](/time/zones/est) (local time in [](/worldclock/usa/washington-dc)[Washington DC, District of Columbia](/worldclock/usa/washington-dc))</p>
++<p>Current time is Sunday, December 13, 2026 at 9:53:19 pm [EST](/time/zones/est) (local time in [](/worldclock/usa/atlanta)[Atlanta](/worldclock/usa/atlanta))</p>
+ <br>
+ <p>You may need to press Reload or Refresh on your browser to update the numbers.</p>
+ <br></code></pre>]]></description><pubDate>Mon, 14 Dec 2026 02:53:19 +0000</pubDate><guid>example-changelog-6ac7c214</guid></item><item><title>Countdown to  New Year 2027 in Washington DC, District of Columbia</title><link>https://gpwclark.github.io/watcher/content/example-changelog/20261213-071132209374.html?date=2026-12-13T07:11:32.209091+00:00</link><description><![CDATA[Count the seconds to the New Year in any location or time zone.
 
 <pre><code>@@ -2,21 +2,21 @@
  <p>](/)</p>
@@ -566,35 +595,4 @@
 +<p>Current time is Friday, December 4, 2026 at 3:22:42 am [CST](/time/zones/cst) (local time in [](/worldclock/usa/des-moines)[Des Moines](/worldclock/usa/des-moines))</p>
  <br>
  <p>You may need to press Reload or Refresh on your browser to update the numbers.</p>
- <br></code></pre>]]></description><pubDate>Fri, 04 Dec 2026 09:22:42 +0000</pubDate><guid>example-changelog-67614076</guid></item><item><title>Countdown to  New Year 2027 in Washington DC, District of Columbia</title><link>https://gpwclark.github.io/watcher/content/example-changelog/20261203-140611194715.html?date=2026-12-03T14:06:11.194524+00:00</link><description><![CDATA[Count the seconds to the New Year in any location or time zone.
-
-<pre><code>@@ -2,21 +2,21 @@
- <p>](/)</p>
- <br>
- <p>[](/counters/fullscreen.html?mode=m&year=2027)</p>
--<pre>29       days</pre>
--<pre>718      hours</pre>
--<pre>43096    minutes</pre>
--<p>2585778  seconds</p>
-+<pre>28       days</pre>
-+<pre>686      hours</pre>
-+<pre>41213    minutes</pre>
-+<p>2472829  seconds</p>
- <br>
- <br>
--<p>until Friday, January 1, 2027 ([Hermiston](/worldclock/usa/hermiston) time)</p>
-+<p>until Friday, January 1, 2027 ([Washington DC, District of Columbia](/worldclock/usa/washington-dc) time)</p>
- <br>
- <p>[](/counters/fullscreen.html?mode=a&year=2027)</p>
- <br>
--<p>29 days, 22 hours, 16 minutes, 18 seconds</p>
-+<p>28 days, 14 hours, 53 minutes, 49 seconds</p>
- <br>
--<p>until Friday, January 1, 2027 ([Hermiston](/worldclock/usa/hermiston) time)</p>
-+<p>until Friday, January 1, 2027 ([Washington DC, District of Columbia](/worldclock/usa/washington-dc) time)</p>
- <br>
--<p>Current time is Wednesday, December 2, 2026 at 1:43:42 am [PST](/time/zones/pst) (local time in [](/worldclock/usa/hermiston)[Hermiston](/worldclock/usa/hermiston))</p>
-+<p>Current time is Thursday, December 3, 2026 at 9:06:11 am [EST](/time/zones/est) (local time in [](/worldclock/usa/washington-dc)[Washington DC, District of Columbia](/worldclock/usa/washington-dc))</p>
- <br>
- <p>You may need to press Reload or Refresh on your browser to update the numbers.</p>
- <br></code></pre>]]></description><pubDate>Thu, 03 Dec 2026 14:06:11 +0000</pubDate><guid>example-changelog-437aab1c</guid></item></channel></rss>
+ <br></code></pre>]]></description><pubDate>Fri, 04 Dec 2026 09:22:42 +0000</pubDate><guid>example-changelog-67614076</guid></item></channel></rss>
